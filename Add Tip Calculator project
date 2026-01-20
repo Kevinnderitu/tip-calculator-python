@@ -1,0 +1,6 @@
+git init
+git add tip_calculator.py
+git commit -m "Add Tip Calculator project"
+git branch -M main
+git remote add origin https://github.com/<your-username>/tip-calculator-python.git
+git push -u origin main
